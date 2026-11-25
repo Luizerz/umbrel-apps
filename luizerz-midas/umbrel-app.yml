@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Midas
-version: "0.2.2"
+version: "0.3.0"
 tagline: Gastos do cartão, aporte e o que sobra do salário
 icon: https://raw.githubusercontent.com/Luizerz/umbrel-apps/main/luizerz-midas/icon.svg
 description: >-
@@ -21,9 +21,12 @@ description: >-
 
   Use só na rede local ou pela VPN. Não exponha a porta na internet.
 releaseNotes: >-
-  Aba Pessoas arrumada no iPhone: os cards não estouram mais a tela. Cada
-  pessoa mostra o total em destaque e, em cada mês, um resumo curto
-  (quantos lançamentos e de quais cartões).
+  Backup e exportação completa em Ajustes > Dados. Baixe um backup (.db) com
+  todos os dados, ou um .zip com o backup, as planilhas em CSV e um relatório
+  em PDF (gráfico, gastos por cartão, pessoas e maiores compras). Dá para
+  restaurar um backup pelo próprio Midas; antes, ele guarda uma cópia do banco
+  atual. Os três pedem a senha de novo. Também atualiza o Next.js com
+  correções de segurança.
 
 developer: Luiz Sena
 website: https://github.com/Luizerz/umbrel-apps

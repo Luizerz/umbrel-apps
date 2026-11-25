@@ -10,7 +10,7 @@ services:
 
   web:
     # Gerado pelo workflow .github/workflows/image.yml (tag + digest multi-arch).
-    image: ghcr.io/luizerz/midas:0.2.2@sha256:fc3aef9c177bf865889f426df318081c8941e46874aca0de4a87da63d621290a
+    image: ghcr.io/luizerz/midas:0.3.0@sha256:e9e5affd65fb937a38c9deea7e7a65dae0c126aebcdc18812fd407244afe8212
     user: "1000:1000"
     init: true
     restart: on-failure
