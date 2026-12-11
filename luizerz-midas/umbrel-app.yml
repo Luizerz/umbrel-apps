@@ -4,12 +4,12 @@ storage:
   dataRoot: data
 category: finance
 name: Midas
-version: "0.3.0"
+version: "0.4.0"
 tagline: Gastos do cartão, aporte e o que sobra do salário
 icon: https://raw.githubusercontent.com/Luizerz/umbrel-apps/main/luizerz-midas/icon.svg
 description: >-
   Substitui a planilha mensal de gastos: faturas dos cartões (importadas da
-  Nubank e da Rico), descontos de quem usa seus cartões, pagamentos fixos,
+  Nubank, da Rico e do Itaú), descontos de quem usa seus cartões, pagamentos fixos,
   aporte e quanto sobra livre no mês.
 
 
@@ -21,12 +21,10 @@ description: >-
 
   Use só na rede local ou pela VPN. Não exponha a porta na internet.
 releaseNotes: >-
-  Backup e exportação completa em Ajustes > Dados. Baixe um backup (.db) com
-  todos os dados, ou um .zip com o backup, as planilhas em CSV e um relatório
-  em PDF (gráfico, gastos por cartão, pessoas e maiores compras). Dá para
-  restaurar um backup pelo próprio Midas; antes, ele guarda uma cópia do banco
-  atual. Os três pedem a senha de novo. Também atualiza o Next.js com
-  correções de segurança.
+  Importa a fatura do Itaú em PDF (o Itaú não exporta CSV). Em Faturas >
+  Importar, escolha o PDF baixado pelo app ou site do Itaú: o Midas lê os
+  lançamentos, parcelas, estornos e o portador de cada cartão, usa o mês do
+  vencimento e avisa se a soma lida não bater com o total da fatura.
 
 developer: Luiz Sena
 website: https://github.com/Luizerz/umbrel-apps
