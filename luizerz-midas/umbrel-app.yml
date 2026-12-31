@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Midas
-version: "0.4.0"
+version: "0.5.0"
 tagline: Gastos do cartão, aporte e o que sobra do salário
 icon: https://raw.githubusercontent.com/Luizerz/umbrel-apps/main/luizerz-midas/icon.svg
 description: >-
@@ -21,10 +21,11 @@ description: >-
 
   Use só na rede local ou pela VPN. Não exponha a porta na internet.
 releaseNotes: >-
-  Importa a fatura do Itaú em PDF (o Itaú não exporta CSV). Em Faturas >
-  Importar, escolha o PDF baixado pelo app ou site do Itaú: o Midas lê os
-  lançamentos, parcelas, estornos e o portador de cada cartão, usa o mês do
-  vencimento e avisa se a soma lida não bater com o total da fatura.
+  Importa a fatura do Itaú também em Excel (.xlsx), além do PDF. Em Faturas >
+  Importar, escolha a planilha baixada pelo app ou site do Itaú. Se a fatura
+  ainda estiver aberta, o Midas avisa que o valor é parcial: importe de novo
+  depois do fechamento, em Excel ou PDF, e os donos dos lançamentos são
+  mantidos.
 
 developer: Luiz Sena
 website: https://github.com/Luizerz/umbrel-apps
